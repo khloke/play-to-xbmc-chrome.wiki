@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 ### Q: I can't play Vevo videos on YouTube!
 A: Most Vevo videos on YouTube have some kind of licensing restriction associated with it, which is the reason why they can't be played on Kodi by default. To play these videos, you will have to install the [Bromix Repository](http://forum.kodi.tv/showthread.php?tid=200295) add-on for Kodi. This repository includes a version of the YouTube add-on that has been updated to play Vevo videos. To install, download the Bromix repository zip file and do the following on Kodi:
 
