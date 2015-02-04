@@ -13,7 +13,7 @@ A: Most Vevo videos on YouTube have some kind of licensing restriction associate
 A: There's already an app called [Yatse](https://play.google.com/store/apps/details?id=org.leetzone.android.yatsewidgetfree) that does the same thing and more! If you have the app installed, simply "Share" the YouTube video from the YouTube app to Yatse and it will play it on Kodi.
 
 ### Q: Vimeo doesn't work anymore, please fix it!
-A: This is actually a problem with the Vimeo add-on on Kodi. It looks like the developer of that add-on had already abandoned the project, so I don't expect it to be fixed anytime soon. I had removed Vimeo from the list of supported sites. That means I won't be supporting Vimeo until someone fixes or creates a new Vimeo add-on that works.
+A: This is actually a problem with the Vimeo add-on on Kodi. It looks like the developer of that add-on had already abandoned the project, so I don't expect it to be fixed anytime soon. I have removed Vimeo from the list of supported sites. That means I won't be supporting Vimeo until someone fixes or creates a new Vimeo add-on that works.
 
 ### Q: Can you add a feature to display the current Queue list in the extension?
 A: I would love to, but I can't. This is a problem with the way add-ons work on Kodi. When queueing an online video on Kodi to played on a specific add-on, a video ID (taken from the web page) and the add-on's name is sent to Kodi to be queued. The problem with that is Kodi doesn't know what the title of the video is until it is played because the add-on is not run until it is played. So when a bunch of online videos are queued on Kodi, and the extension requests the playlist Kodi, Kodi would only return a list of videos with no names, therefore making is pretty much useless.
