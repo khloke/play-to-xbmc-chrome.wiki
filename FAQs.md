@@ -29,3 +29,7 @@ A: This is controlled by the YouTube add-on on Kodi. You can set this by navigat
 
 ### Q: It would be great if I could queue a playlist.
 A: Fortunately for you, you already can! If you're current viewing a playlist or playing a playlist on YouTube, simply click on the extension, click on the dropdown next to +Favourite and click "Queue Playlist"!
+
+### Q: Can you explain those permissions?
+* **Your data on all websites:** Needed so that the extension could send JSON requests to any URL that you might put in the settings. I'm not saving any of your data or sending them anywhere. You can look at the source code to verify my claim.
+* **Your tabs and browsing activity:** Used only for getting the URL of the current tab so that we could use it to obtain the video id for sending to XBMC. Again, I'm not saving any of your activities or sending them anywhere. You can look at the source code to verify my claim.
