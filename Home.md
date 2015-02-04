@@ -1,2 +1,0 @@
-# Setting Up
-For Play to XBMC/Kodi to work, you'll first have to setup XBMC/Kodi, then setup Play to XBMC/Kodi with the correct IP address and port. This page will guide you step by step on how to achieve this.
