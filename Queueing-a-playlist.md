@@ -1,5 +1,3 @@
-# Queueing a playlist
-
 Contrary to popular belief, it IS possible to queue YouTube playlists using Play to Kodi.
 
 ## Step 1
