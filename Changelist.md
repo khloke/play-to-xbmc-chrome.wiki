@@ -1,4 +1,4 @@
-# Update 1.7.8.1
+# Update 1.7.8.0 - 1.7.8.1
 * Note: The new YouTube UI has broken support for context menus on the video, and it has proven to be a very huge pain in the ass to fix. I'm working on it.
 * Added Quasar client support (Thanks to phuonglm)
 * Added support for Cda.pl (Thanks to maciej-rosiek)
@@ -7,7 +7,6 @@
 * Fixed an issue with query strings on video links.
 
 # Update 1.7.7.2
-* Note: The new YouTube UI has broken support for context menus on the video, and it has proven to be a very huge pain in the ass to fix. I'm working on it.
 * Fixed context menus on user page and subscription page (Possibly every other page where it didn't work.
 * Fixed support for Yle Areena & ruutu.fi (Thanks to amergin for this fix)
 * Fixed an issue where the seeker would occasionally move at an incorrect speed, or have an incorrect time to the video.
